@@ -8,4 +8,4 @@ Deterministic paper-trading bot. Skips raw launches; buys only mature
 curves with real reserve, a broad buyer base, and accelerating buy flow.
 Pyramids a second tranche only into profitable positions while flow stays
 healthy. Exits on take-profit, stop-loss, creator sell, flow reversal, or
-time limit. No clock, randomness, network, or real funds.
+time limit. Paper-only replay: no clock, randomness, network, or real funds.
